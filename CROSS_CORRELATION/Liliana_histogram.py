@@ -8,14 +8,14 @@ Created on Fri Oct  9 13:16:38 2026
 """
 
 #Display histograms?
-DisplayHistogram1 = "y"
-#DisplayHistogram1 = "n"
+#DisplayHistogram1 = "y"
+DisplayHistogram1 = "n"
 
 DisplayHistogram2 = "y"
 #DisplayHistogram2 = "n"
 
-DisplayHistogram3 = "y"
-#DisplayHistogram3 = "n"
+#DisplayHistogram3 = "y"
+DisplayHistogram3 = "n"
 
 #sample settings
 #sample = "DR9 & DR16"
