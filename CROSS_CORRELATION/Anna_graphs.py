@@ -23,8 +23,8 @@ sample = 'DR16'
 #CC = 'CIV_blue'
 #CC = 'CIV_EW'
 #CC = 'HeII_EW'
-#CC = 'BI'
-CC = 'BI_vmax'
+CC = 'BI'
+#CC = 'BI_vmax'
 #CC = 'BI_vmin'
 #CC = 'log_HeIIEW'
 
@@ -469,17 +469,18 @@ ax6 = fig.add_subplot(gs[2, 2])
 #Legend for Histograms
 ax7 = fig.add_subplot(gs[0,1])
 
-cbarax = fig.add_axes([-0.03, 0.055, 0.02, 0.93])
 
 #VMIN ORIGINAL IS 500
 #--------------LBOL vs MBH--------------------
 cm = ax1.hexbin(Parent_mbh[samplefilterparent], Parent_lbol[samplefilterparent],  C = Samplecolormap_parent[samplefilterparent], gridsize = 35, cmap = Colorappearance , reduce_C_function = np.median, mincnt = 4, 
                 vmin=min(filter(math.isfinite,Samplecolormap_EHVO[samplefilterEHVO])), vmax=max(Samplecolormap_EHVO[samplefilterEHVO]), edgecolor = 'None', zorder= 99)
 
+cbarax = fig.add_axes([-0.03, 0.055, 0.02, 0.93])
 cbar = plt.colorbar(cm, cax=cbarax)
 cbarax.set_ylabel(colorbarname, rotation = 90, fontname='serif')
 cbarax.yaxis.set_ticks_position('left')
 cbarax.yaxis.set_label_position('left')
+
 sc = ax1.scatter(EHVO_mbh[samplefilterEHVO], EHVO_lbol[samplefilterEHVO], c = Samplecolormap_EHVO[samplefilterEHVO], zorder = 100, cmap = Colorappearance, edgecolor = 'k', s = 30, vmin=cbar.vmin, vmax=cbar.vmax, label = 'EHVO')
 #'BI vmax'
 
