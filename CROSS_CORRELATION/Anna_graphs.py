@@ -13,6 +13,7 @@ from astropy import stats
 import pandas as pd
 import os
 import math
+import time 
 
 ### Sample Settings
 sample = 'DR16'
@@ -22,8 +23,8 @@ sample = 'DR16'
 ### Color code by sample
 #CC = 'CIV_blue'
 #CC = 'CIV_EW'
-#CC = 'HeII_EW'
-CC = 'BI'
+CC = 'HeII_EW'
+#CC = 'BI'
 #CC = 'BI_vmax'
 #CC = 'BI_vmin'
 #CC = 'log_HeIIEW'
@@ -33,7 +34,7 @@ CC = 'BI'
 Colorappearance = 'viridis_r'
 
 
-
+start_time = time.time()
 #XQR-30 Properties File
 xqrdata = pd.read_csv('https://raw.githubusercontent.com/paolaUWB/DR16Q/Anna/CROSS_CORRELATION/XQR30_Property_Data.csv')
 
@@ -487,7 +488,7 @@ sc = ax1.scatter(EHVO_mbh[samplefilterEHVO], EHVO_lbol[samplefilterEHVO], c = Sa
 ax1.set_xlim(8.4,10.5)
 ax1.set_ylim(46.1,48.1)
 #ax1.legend(loc='upper right')
-ax1.set_xticklabels([])
+
 ax1.set_ylabel('log($L_{bol}$/erg s$^{-1}$)', fontname='serif')
 ax1.tick_params(top=True, labeltop=False, bottom=True, right = True, labelright = False)
 
@@ -560,3 +561,4 @@ plt.tight_layout()
 plt.show()
 #filepath = "C:/Users/annam/Desktop/Research/Emission_PhysicalProperties/Plots/CORNERPLOTSV3.pdf"
 #plt.savefig(filepath, dpi=400, bbox_inches='tight')
+print("--- %s seconds" %(time.time()-start_time))
