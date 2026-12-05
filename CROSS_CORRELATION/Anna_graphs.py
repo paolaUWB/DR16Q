@@ -23,11 +23,11 @@ sample = 'DR16'
 ### Color code by sample
 #CC = 'CIV_blue'
 #CC = 'CIV_EW'
-CC = 'HeII_EW'
+#CC = 'HeII_EW'
 #CC = 'BI'
 #CC = 'BI_vmax'
 #CC = 'BI_vmin'
-#CC = 'log_HeIIEW'
+CC = 'log_HeIIEW'
 
 ### map color style
 #Colorappearance = 'viridis'
