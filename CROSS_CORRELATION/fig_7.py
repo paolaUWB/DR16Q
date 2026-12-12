@@ -13,8 +13,8 @@ import os
 import math
 
 #Display graphs?
-x_axis = 'mbh'
-#x_axis = 'lbol'
+#x_axis = 'mbh'
+x_axis = 'lbol'
 #x_axis = 'edd'
 
 #y_axis = 'mbh'
